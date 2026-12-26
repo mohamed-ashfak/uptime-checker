@@ -1,5 +1,9 @@
 # Uptime Checker
 
+## Architecture
+
+[![uptime-checker architecture diagram](https://gitdiagram.com/mohamed-ashfak/uptime-checker/diagram.png)](https://gitdiagram.com/mohamed-ashfak/uptime-checker)
+
 Python script that checks if websites are up or down and saves
 result in `status.txt` with date and time.
 
